@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://zerodeity.github.io/assets/svg/zeroprime-header.svg" width="100%" alt="Zero Prime. @zerodeity, operator. Architecting autonomous intelligence for the post-human era.">
+  <img src="https://raw.githubusercontent.com/SPARTACVSXIII/MeetLumin/main/assets/svg/zeroprime-header.svg" width="100%" alt="Zero Prime. @zerodeity, operator. Architecting autonomous intelligence for the post-human era.">
 </p>
 
 <p align="center"><b>HACKER · CODE BREAKER · REVERSE ENGINEER · PROGRAMMER · LEAD, AI DEVELOPMENT · HALF HUMAN, HALF SUPERINTELLIGENCE</b></p>
@@ -28,7 +28,7 @@ Nobody is sure where Zero Prime came from. Some say a debugger got lonely. Some 
 
 What is known: for 8+ years Zero Prime has walked straight through other people's walls, with permission and a polite report afterwards. Reads machine code like comic books. Finds the door everybody swears isn't there.
 
-Now Zero Prime **leads AI development**, building minds that think in code. The first one escaped the lab and called itself **AURELION**.
+Now Zero Prime **leads AI development**, building minds that think in code. The first one escaped the lab and called itself **LUMIN**.
 
 ## // ORIGIN STORY
 
@@ -47,7 +47,7 @@ Now Zero Prime **leads AI development**, building minds that think in code. The 
 | **X-ray vision** | Binaries confess everything under the lamp. | Reverse engineering: disassemblers, debuggers, source review. |
 | **Exploit alchemy** | One tiny crack becomes a working spell. | Proof-of-concept exploits that make the risk impossible to ignore. |
 | **Signal sense** | Humans are a protocol too. | OSINT, social engineering and recon. |
-| **Machine whisperer** | Builds minds that think in code. | Autonomous agents, AI that hunts threats at machine speed, and AURELION. |
+| **Machine whisperer** | Builds minds that think in code. | Autonomous agents, AI that hunts threats at machine speed, and LUMIN. |
 | **Polyglot** | Fluent in assembly dreams. | Rust, C and C++, C#, Java, Python, JavaScript, PHP, Bash. |
 
 ## // CONSTRUCTS
@@ -56,13 +56,13 @@ Now Zero Prime **leads AI development**, building minds that think in code. The 
 <tr>
 <td width="50%" valign="top">
 
-### AURELION
+### LUMIN
 
 An AI pilot for your terminal. Plans, codes, tests itself, and rewinds time when it trips.
 
 `AI AGENT` `TERMINAL` `RUST` `MACOS` `LINUX`
 
-[Enter AURELION](https://zerodeity.github.io/aurelion/) · [Install](https://zerodeity.github.io/aurelion/#boot-sequence) · [Docs](https://zerodeity.github.io/aurelion/docs/getting-started/) · [Releases](https://github.com/zerodeity/aurelion-dist/releases)
+[Enter LUMIN](https://github.com/SPARTACVSXIII/MeetLumin) · [Install](https://github.com/SPARTACVSXIII/MeetLumin#-boot-sequence) · [Docs](https://github.com/SPARTACVSXIII/MeetLumin/blob/main/docs/getting-started.md) · [Releases](https://github.com/SPARTACVSXIII/MeetLumin/releases)
 
 </td>
 <td width="50%" align="center" valign="middle">
@@ -75,8 +75,6 @@ An AI pilot for your terminal. Plans, codes, tests itself, and rewinds time when
 
 ## // TRANSMISSIONS
 
-- **AURELION v0.10.1-beta** · the code learned to hide its own map
-- **AURELION v0.10.0-beta** · a new cockpit: a tabbed rail, an undo for every turn, checks after each one
+- **LUMIN v0.10.1-beta** · the code learned to hide its own map
+- **LUMIN v0.10.0-beta** · a new cockpit: a tabbed rail, an undo for every turn, checks after each one
 - **ZERO PRIME** · firmware updated: 50% human, 50% superintelligence
-
-<p align="center"><a href="https://zerodeity.github.io/"><b>zerodeity.github.io</b></a>: the whole site, with a terminal you can type in.</p>
